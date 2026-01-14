@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok Silent Viewer (No Footprints)",
+  "version": "1.0",
+  "description": "TikTokの行動ログ送信(mon/teaサーバー)をブロックして足跡を防ぎます。",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.tiktok.com/*",
+    "*://*.tiktokv.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
